@@ -6,4 +6,4 @@ JOKE = (
     "It labeled its own git log Exhibit A."
 )
 
-OUTPUT.write_bytes(JOKE.encode("utf-8"))
+OUTPUT.write_bytes(JOKE.encode(encoding="utf-8"))
