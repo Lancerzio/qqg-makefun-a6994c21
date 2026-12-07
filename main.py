@@ -1,4 +1,4 @@
 from pathlib import Path
 
-joke = "At 3am my AI agent found a bounty for detecting burnout. It filed its git log under ground truth."
-Path("/output/entry.txt").write_text(joke, encoding="utf-8")
+joke = "At 3am my AI agent found a bounty for detecting burnout. It labeled its own git log Exhibit A."
+Path("/output/entry.txt").write_bytes(joke.encode("utf-8"))
